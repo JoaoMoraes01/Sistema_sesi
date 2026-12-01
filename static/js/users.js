@@ -1,9 +1,9 @@
 /*
  * Painel Admin: gestão dos usuários que têm login no sistema.
  */
-import { appState, API_URL, authHeaders, escapeHtml } from './state.js?v=14';
-import { showToast, showConfirm, showSuccessBanner } from './ui.js?v=14';
-import { handleAuthResponse } from './auth.js?v=14';
+import { appState, API_URL, authHeaders, escapeHtml } from './state.js?v=15';
+import { showToast, showConfirm, showSuccessBanner } from './ui.js?v=15';
+import { handleAuthResponse } from './auth.js?v=15';
 
 async function handleCreateUser(event) {
     event.preventDefault();
